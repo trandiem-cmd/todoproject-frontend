@@ -1,5 +1,5 @@
 // const BACKEND_ROOT_URL = 'http://localhost:3001' ;
-const BACKEND_ROOT_URL = 'https://todoproject-backend-h92h.onrender.com';
+const BACKEND_ROOT_URL = 'https://todoproject-backend-2-qtyh.onrender.com/';
 import {Todos} from "./class/Todos.js";
 const todos = new Todos(BACKEND_ROOT_URL);
 const list = document.querySelector('ul');
